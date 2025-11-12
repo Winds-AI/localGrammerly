@@ -1,0 +1,28 @@
+{
+  "name": "offline-grammar-buddy",
+  "version": "0.1.0",
+  "description": "Offline grammar checker Chrome/Edge extension using local AI models",
+  "type": "module",
+  "packageManager": "pnpm@8.0.0",
+  "scripts": {
+    "build": "node esbuild.config.js",
+    "watch": "node esbuild.config.js --watch",
+    "lint": "eslint .",
+    "test:local": "echo 'Open tests/testpage.html in browser'"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/chrome": "^0.1.28",
+    "@types/node": "^24.10.1",
+    "@typescript-eslint/eslint-plugin": "^8.46.4",
+    "@typescript-eslint/parser": "^8.46.4",
+    "esbuild": "^0.27.0",
+    "eslint": "^9.39.1",
+    "globals": "^15.14.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.4"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.7.6"
+  }
+}
